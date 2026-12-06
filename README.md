@@ -75,12 +75,3 @@
 | :--- | :--- | :--- |
 | **[LLM Chatbot & Local RAG](https://github.com/aryan01-alt/terminal-chatbot)** | 3-stage LLM application progressing from a CLI chatbot to a multi-document RAG web app with local embeddings and source-chunk inspection. | Python, Gemini API, Streamlit, ChromaDB |
 | **ThreatLens** | Secure mobility & cybersecurity backend featuring scalable REST APIs, role-based access control (RBAC), Cloudflare tunneling, and automated binary scanning. | Node.js, TypeScript, Sequelize, Docker, Git |
-
----
-
-### 📊 GitHub Analytics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=aryan01-alt&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aryan01-alt&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages" />
-</p>
