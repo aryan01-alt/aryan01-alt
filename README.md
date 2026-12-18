@@ -67,6 +67,6 @@
 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
-| **[Fault-Tolerant Webhook Delivery Engine](https://github.com/aryan01-alt/webhook-delivery-engine)** | Crash-safe, at-least-once webhook engine with idempotent ingestion, Redis Lua per-endpoint concurrency limits, HMAC-SHA256 signing, DLQ replay, chaos testing (0 lost events), and k6 load benchmarks (402.5 req/s ingestion). | TypeScript, Fastify, PostgreSQL, Redis, BullMQ, Docker, Prometheus, k6 |
+| **[webhook-engine](https://github.com/aryan01-alt/webhook-delivery-engine)** | Crash-safe, at-least-once webhook engine with idempotent ingestion, Redis Lua per-endpoint concurrency limits, HMAC-SHA256 signing, DLQ replay, chaos testing (0 lost events), and k6 load benchmarks (402.5 req/s ingestion). | TypeScript, Fastify, PostgreSQL, Redis, BullMQ, Docker, Prometheus, k6 |
 | **[Production-Style Hybrid RAG & LLM Gateway](https://github.com/aryan01-alt/Production-Style-AI-Backend-)** | Two-service AI backend featuring an LLM Gateway (SHA-256 auth, rate limiting, Gemini-to-Groq failover, caching, SSE streaming) and a hybrid RAG service (ChromaDB + BM25 RRF) achieving 90.0% Hit@1 and 90.2% citation precision. | Python, FastAPI, ChromaDB, BM25, SQLite, Gemini, Groq, Docker |
 | **ThreatLens** *(Internship)* | Secure mobility & cybersecurity backend featuring scalable REST APIs, role-based access control (RBAC), Cloudflare tunneling, and automated binary scanning workflows. | Node.js, TypeScript, Sequelize, Docker, Git |
